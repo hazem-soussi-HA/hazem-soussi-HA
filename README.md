@@ -55,6 +55,7 @@ AI is an energy — available to those who deserve it, for good reason.
 | **Cloud Infrastructure** | Multi-tier architectures, K8s farms, GitOps control planes, mesh orchestration with live organ dashboards |
 | **Full-Stack & Real-time Web** | WebGL Earth with physical day/night terminator, SSE streaming UIs, zero-dependency hardened pages |
 | **Security** | Loopback-only architectures, token auth everywhere, machine-bound license crypto (Fernet + CPUID), audit-ready session logs |
+| **Quantum Physics / Cryptography** | Quantum Encryption in Graphic — BB84 QKD simulation (basis sifting, QBER abort, privacy amplification) + post-quantum crypto (ML-KEM/ML-DSA/FHE) visualized in WebGL and computed by a real C→WebAssembly core; live demo + native test vectors proving clean QBER 0% vs Eve ~25% |
 
 ---
 
@@ -63,7 +64,7 @@ AI is an energy — available to those who deserve it, for good reason.
 **Available for:** Full-time · Contract · Freelance · Remote
 **Domains:** OS Development · Private/Sovereign AI deployments · Cloud Infrastructure · Security Hardening
 
-📧 **hazem.soussi@gmail.com**
+📧 **hazem.soussi@gmail.com** (professional contact — grants, collaboration, commissions; please never send secrets/keys by email)
 
 ---
 
